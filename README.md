@@ -1,0 +1,141 @@
+# Sugared Ship Tools - ready-to-run data APIs on Apify
+
+Small, reliable data tools you can run from the browser, from your code (Python, JavaScript, cURL) or from an AI agent (MCP).
+You pay only for results (pay-per-event), with no subscription. Paid Apify plans get 10-50% off.
+All tools run on [Apify](https://apify.com): you need a free Apify account and its API token.
+
+| Tool | What it does | Price | Status |
+|---|---|---|---|
+| [Apple App Store Scraper](https://apify.com/sugared_ship/app-store-scraper) | App Store app details, reviews and top charts in 150+ countries | $0.25 / 1,000 reviews | [![status](https://apify.com/actor-badge?actor=sugared_ship/app-store-scraper)](https://apify.com/sugared_ship/app-store-scraper) |
+| [Broken Link Checker](https://apify.com/sugared_ship/broken-link-checker) | Find dead links, 404s and broken images across a whole site | $0.50 / 1,000 links checked | [![status](https://apify.com/actor-badge?actor=sugared_ship/broken-link-checker)](https://apify.com/sugared_ship/broken-link-checker) |
+| [Bulk Domain Checker](https://apify.com/sugared_ship/domain-checker) | WHOIS/RDAP expiry, DNS, SSL days left, SPF/DMARC for many domains | $1.50 / 1,000 domains | [![status](https://apify.com/actor-badge?actor=sugared_ship/domain-checker)](https://apify.com/sugared_ship/domain-checker) |
+| [Image to Text OCR](https://apify.com/sugared_ship/image-to-text-ocr) | OCR text, QR codes and barcodes from images (29 languages) | $2.50 / 1,000 images | [![status](https://apify.com/actor-badge?actor=sugared_ship/image-to-text-ocr)](https://apify.com/sugared_ship/image-to-text-ocr) |
+| [Naver Blog Scraper](https://apify.com/sugared_ship/naver-blog-archive) | Archive Naver blog posts as text, Markdown and images | $2 / 1,000 posts | [![status](https://apify.com/actor-badge?actor=sugared_ship/naver-blog-archive)](https://apify.com/sugared_ship/naver-blog-archive) |
+| [PDF Text Extractor](https://apify.com/sugared_ship/pdf-text-extractor) | PDF to text, clean Markdown and tables, OCR for scanned pages | $2 / 1,000 PDFs | [![status](https://apify.com/actor-badge?actor=sugared_ship/pdf-text-extractor)](https://apify.com/sugared_ship/pdf-text-extractor) |
+| [Website SEO Audit](https://apify.com/sugared_ship/seo-site-audit) | Crawl a site and get an on-page SEO report for every page | $4 / 1,000 pages | [![status](https://apify.com/actor-badge?actor=sugared_ship/seo-site-audit)](https://apify.com/sugared_ship/seo-site-audit) |
+| [Shopify & WooCommerce Products Scraper + Price Monitor](https://apify.com/sugared_ship/shopify-woocommerce-products) | All products, prices, variants and stock from Shopify/WooCommerce stores | $0.70 / 1,000 products | [![status](https://apify.com/actor-badge?actor=sugared_ship/shopify-woocommerce-products)](https://apify.com/sugared_ship/shopify-woocommerce-products) |
+| [Website Screenshot](https://apify.com/sugared_ship/website-screenshot) | Full-page, mobile or element screenshots as PNG, JPEG or PDF | $5 / 1,000 screenshots | [![status](https://apify.com/actor-badge?actor=sugared_ship/website-screenshot)](https://apify.com/sugared_ship/website-screenshot) |
+
+All tools: [apify.com/sugared_ship](https://apify.com/sugared_ship)
+
+## Quick start (Python)
+
+```bash
+pip install "apify-client>=3"
+export APIFY_TOKEN=...   # Apify Console -> Settings -> API & Integrations
+python examples/check_domains.py example.com github.com
+```
+
+Every tool works the same way: send an input, get a list of result rows (JSON, CSV or Excel).
+
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("<YOUR_APIFY_TOKEN>")
+run = client.actor("sugared_ship/domain-checker").call(run_input={"domains": ["example.com", "github.com"]})
+for row in client.dataset(run.default_dataset_id).iterate_items():
+    print(row["domain"], row["daysToExpiry"], row["sslDaysLeft"], row["issues"])
+```
+
+More examples: [examples/](examples/)
+
+## Use them from an AI agent (MCP)
+
+Add this MCP server to Claude, Cursor, VS Code or any MCP client and your agent can run every tool:
+
+```
+https://mcp.apify.com?tools=sugared_ship/app-store-scraper,sugared_ship/broken-link-checker,sugared_ship/domain-checker,sugared_ship/image-to-text-ocr,sugared_ship/naver-blog-archive,sugared_ship/pdf-text-extractor,sugared_ship/seo-site-audit,sugared_ship/shopify-woocommerce-products,sugared_ship/website-screenshot
+```
+
+## One-call recipes (cURL)
+
+`run-sync-get-dataset-items` starts the tool, waits and returns the results in one HTTP request.
+
+### Apple App Store Scraper
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/sugared_ship~app-store-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H 'Content-Type: application/json' -d '{"appIds": ["https://apps.apple.com/us/app/notion-notes-tasks-ai/id1232780281"], "countries": ["us"]}'
+```
+
+Get App Store app details, user reviews and top charts for any of 150+ countries. [Open in Apify Store](https://apify.com/sugared_ship/app-store-scraper)
+
+### Broken Link Checker
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/sugared_ship~broken-link-checker/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H 'Content-Type: application/json' -d '{"startUrls": [{"url": "https://crawlee.dev"}], "maxPagesPerSite": 20, "maxLinksPerSite": 500}'
+```
+
+Crawl a website and check every link and image on it. [Open in Apify Store](https://apify.com/sugared_ship/broken-link-checker)
+
+### Bulk Domain Checker
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/sugared_ship~domain-checker/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H 'Content-Type: application/json' -d '{"domains": ["apify.com", "example.com", "expired.badssl.com"]}'
+```
+
+Check many domains at once: registration and expiry date (RDAP/WHOIS), registrar, DNS records (A, AAAA, MX, NS, TXT, CAA), SSL certificate issuer and days left,... [Open in Apify Store](https://apify.com/sugared_ship/domain-checker)
+
+### Image to Text OCR
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/sugared_ship~image-to-text-ocr/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H 'Content-Type: application/json' -d '{"urls": ["https://raw.githubusercontent.com/tesseract-ocr/test/main/testing/phototest.tif", "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/EAN_auf_einer_Teepackung.jpg/1280px-EAN_auf_einer_Teepackung.jpg"]}'
+```
+
+Read the text in images (photos, scans, screenshots, receipts, signs) with OCR in 29 languages, plus QR codes and barcodes. [Open in Apify Store](https://apify.com/sugared_ship/image-to-text-ocr)
+
+### Naver Blog Scraper
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/sugared_ship~naver-blog-archive/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H 'Content-Type: application/json' -d '{"blogs": ["yubunamnote"]}'
+```
+
+Archive every post of a Naver blog (네이버 블로그), single post URLs or keyword search results. [Open in Apify Store](https://apify.com/sugared_ship/naver-blog-archive)
+
+### PDF Text Extractor
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/sugared_ship~pdf-text-extractor/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H 'Content-Type: application/json' -d '{"urls": ["https://arxiv.org/pdf/1706.03762"]}'
+```
+
+Extract text, clean Markdown (headings, lists, tables), tables as rows and metadata from PDF links. [Open in Apify Store](https://apify.com/sugared_ship/pdf-text-extractor)
+
+### Website SEO Audit
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/sugared_ship~seo-site-audit/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H 'Content-Type: application/json' -d '{"startUrls": [{"url": "https://crawlee.dev"}]}'
+```
+
+Crawl any website and get an on-page SEO report for every page: titles, meta descriptions, H1s, canonicals, noindex, broken pages, redirects, thin content, missing... [Open in Apify Store](https://apify.com/sugared_ship/seo-site-audit)
+
+### Shopify & WooCommerce Products Scraper + Price Monitor
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/sugared_ship~shopify-woocommerce-products/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H 'Content-Type: application/json' -d '{"startUrls": [{"url": "https://www.nalgene.com"}]}'
+```
+
+Get every product from any Shopify or WooCommerce store: prices, sale prices, variants, stock, SKUs, images, descriptions. [Open in Apify Store](https://apify.com/sugared_ship/shopify-woocommerce-products)
+
+### Website Screenshot
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/sugared_ship~website-screenshot/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H 'Content-Type: application/json' -d '{"urls": ["https://apify.com", "https://www.wikipedia.org"]}'
+```
+
+Take screenshots of many web pages at once: full page or one screen, desktop, tablet or phone size, one element by CSS selector, PNG, JPEG or PDF. [Open in Apify Store](https://apify.com/sugared_ship/website-screenshot)
+
+## Feedback
+
+Found a bug or need a feature? Open an issue here or on the tool's Issues tab in Apify Store.
+
+## License
+
+The examples in this repository are MIT licensed.
