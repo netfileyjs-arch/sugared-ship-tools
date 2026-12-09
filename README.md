@@ -132,6 +132,17 @@ curl -X POST "https://api.apify.com/v2/acts/sugared_ship~website-screenshot/run-
 
 Take screenshots of many web pages at once: full page or one screen, desktop, tablet or phone size, one element by CSS selector, PNG, JPEG or PDF. [Open in Apify Store](https://apify.com/sugared_ship/website-screenshot)
 
+## Also as REST APIs on RapidAPI
+
+Same engines, plain HTTPS with a RapidAPI key (free plans included):
+
+- [Social Media Post Generator - AI posts from any URL](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/social-media-post-generator-ai-posts-from-any-url) - one blog/YouTube URL in, a post for X, LinkedIn, Threads, Bluesky, Mastodon, Instagram, Reddit, email and more out, each fitted to the network's limit, with UTM tags ([write-up](https://dev.to/js_y_5b0d1a8c23972e708ee1/turn-one-blog-post-into-ready-posts-for-x-linkedin-instagram-and-reddit-with-one-api-call-59o9))
+- [Domain Checker - WHOIS, SSL, DNS, DMARC](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/domain-checker-whois-ssl-dns-dmarc)
+- [SEO Audit - Website Crawler & Page Checker](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/seo-audit-website-crawler-page-checker)
+- [Broken Link Checker](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/broken-link-checker8)
+- [Shopify WooCommerce Products & Prices](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/shopify-woocommerce-products-prices)
+- [App Store Scraper - Apps, Reviews, Charts](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/app-store-scraper-apps-reviews-charts)
+
 ## Feedback
 
 Found a bug or need a feature? Open an issue here or on the tool's Issues tab in Apify Store.
