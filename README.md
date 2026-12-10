@@ -143,6 +143,17 @@ Same engines, plain HTTPS with a RapidAPI key (free plans included):
 - [Shopify WooCommerce Products & Prices](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/shopify-woocommerce-products-prices)
 - [App Store Scraper - Apps, Reviews, Charts](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/app-store-scraper-apps-reviews-charts)
 
+## Also as agent skills on Agensi
+
+Prefer to run the checks inside Claude Code, Cursor or Codex without an Apify account? The same tools are packaged as SKILL.md agent skills on Agensi. They run locally, need no API keys, and refuse private network addresses.
+
+| Skill | What your agent does with it | Price |
+|---|---|---|
+| [Bulk Domain Expiry, SSL & Email Security Checker](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/bulk-domain-expiry-ssl-email-security-checker&utm_source=github) | Registration expiry, SSL, DNS, HTTPS and SPF/DMARC for many domains, with a "fix first" list | $5 |
+| [Website SEO Audit with Broken Link Finder](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/website-seo-audit-with-broken-link-finder&utm_source=github) | Crawls a site, scores technical SEO, lists broken links and the top fixes | $9 |
+
+More skills: [Sugared Ship Tools on Agensi](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/creators/sugared-ship-tools&utm_source=github)
+
 ## Feedback
 
 Found a bug or need a feature? Open an issue here or on the tool's Issues tab in Apify Store.
