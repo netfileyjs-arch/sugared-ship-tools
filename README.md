@@ -151,6 +151,9 @@ Prefer to run the checks inside Claude Code, Cursor or Codex without an Apify ac
 |---|---|---|
 | [Bulk Domain Expiry, SSL & Email Security Checker](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/bulk-domain-expiry-ssl-email-security-checker&utm_source=github) | Registration expiry, SSL, DNS, HTTPS and SPF/DMARC for many domains, with a "fix first" list | $5 |
 | [Website SEO Audit with Broken Link Finder](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/website-seo-audit-with-broken-link-finder&utm_source=github) | Crawls a site, scores technical SEO, lists broken links and the top fixes | $9 |
+| [Website Tech Stack Lookup with Evidence](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/website-tech-stack-lookup-with-evidence&utm_source=github) | CMS, analytics, hosting, CDN and 350+ technologies for one or many sites, each with the evidence that proves it | $5 |
+
+All three together: [Website Health Kit bundle](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/bundles/website-health-kit-domains-ssl-seo-tech-stack&utm_source=github) ($14 instead of $19).
 
 More skills: [Sugared Ship Tools on Agensi](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/creators/sugared-ship-tools&utm_source=github)
 
