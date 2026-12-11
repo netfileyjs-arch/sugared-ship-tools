@@ -153,6 +153,7 @@ Prefer to run the checks inside Claude Code, Cursor or Codex without an Apify ac
 | [Website SEO Audit with Broken Link Finder](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/website-seo-audit-with-broken-link-finder&utm_source=github) | Crawls a site, scores technical SEO, lists broken links and the top fixes | $9 |
 | [Website Tech Stack Lookup with Evidence](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/website-tech-stack-lookup-with-evidence&utm_source=github) | CMS, analytics, hosting, CDN and 350+ technologies for one or many sites, each with the evidence that proves it | $5 |
 | [Bulk Domain Name Availability Checker](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/bulk-domain-name-availability-checker&utm_source=github) | Checks name ideas across many endings against official registries (RDAP/WHOIS): available, taken (with registrar and expiry) or pending delete | $5 |
+| [Bulk URL Status & Redirect Checker](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/bulk-url-status-redirect-checker&utm_source=github) | Checks many URLs or a whole sitemap: status, every redirect hop, final URL, loops, and the noindex/canonical tags that keep pages out of Google | $4.99 |
 
 The first three together: [Website Health Kit bundle](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/bundles/website-health-kit-domains-ssl-seo-tech-stack&utm_source=github) ($14 instead of $19).
 
