@@ -155,6 +155,7 @@ Prefer to run the checks inside Claude Code, Cursor or Codex without an Apify ac
 | [Bulk Domain Name Availability Checker](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/bulk-domain-name-availability-checker&utm_source=github) | Checks name ideas across many endings against official registries (RDAP/WHOIS): available, taken (with registrar and expiry) or pending delete | $5 |
 | [Bulk URL Status & Redirect Checker](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/bulk-url-status-redirect-checker&utm_source=github) | Checks many URLs or a whole sitemap: status, every redirect hop, final URL, loops, and the noindex/canonical tags that keep pages out of Google | $4.99 |
 | [Website to Clean Markdown for RAG](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/website-to-clean-markdown-for-rag&utm_source=github) | Turns web pages or a whole docs site into clean Markdown without menus, ads or cookie banners, ready for RAG or an LLM to read | $5 |
+| [PDF Text & Table Extractor](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/pdf-text-table-extractor&utm_source=github) | Pulls clean text, Markdown tables and metadata out of local PDFs, whole folders or PDF links, with OCR for scanned pages | $5 |
 
 The first three together: [Website Health Kit bundle](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/bundles/website-health-kit-domains-ssl-seo-tech-stack&utm_source=github) ($14 instead of $19).
 
