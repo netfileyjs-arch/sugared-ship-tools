@@ -156,6 +156,7 @@ Prefer to run the checks inside Claude Code, Cursor or Codex without an Apify ac
 | [Bulk URL Status & Redirect Checker](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/bulk-url-status-redirect-checker&utm_source=github) | Checks many URLs or a whole sitemap: status, every redirect hop, final URL, loops, and the noindex/canonical tags that keep pages out of Google | $4.99 |
 | [Website to Clean Markdown for RAG](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/website-to-clean-markdown-for-rag&utm_source=github) | Turns web pages or a whole docs site into clean Markdown without menus, ads or cookie banners, ready for RAG or an LLM to read | $5 |
 | [PDF Text & Table Extractor](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/pdf-text-table-extractor&utm_source=github) | Pulls clean text, Markdown tables and metadata out of local PDFs, whole folders or PDF links, with optional OCR for scanned pages | $5 |
+| [Merge & Deduplicate CSV/Excel Files](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/merge-deduplicate-csv-excel-files&utm_source=github) | Merges CSV, Excel, JSON files and Google Sheets into one table, removes duplicates by any column, fills gaps and filters rows | $5 |
 
 The first three together: [Website Health Kit bundle](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/bundles/website-health-kit-domains-ssl-seo-tech-stack&utm_source=github) ($14 instead of $19).
 
