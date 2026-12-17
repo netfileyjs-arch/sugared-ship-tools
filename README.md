@@ -136,12 +136,12 @@ Take screenshots of many web pages at once: full page or one screen, desktop, ta
 
 Same engines, plain HTTPS with a RapidAPI key (free plans included):
 
-- [Social Media Post Generator - AI posts from any URL](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/social-media-post-generator-ai-posts-from-any-url) - one blog/YouTube URL in, a post for X, LinkedIn, Threads, Bluesky, Mastodon, Instagram, Reddit, email and more out, each fitted to the network's limit, with UTM tags ([write-up](https://dev.to/js_y_5b0d1a8c23972e708ee1/turn-one-blog-post-into-ready-posts-for-x-linkedin-instagram-and-reddit-with-one-api-call-59o9))
-- [Domain Checker - WHOIS, SSL, DNS, DMARC](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/domain-checker-whois-ssl-dns-dmarc)
-- [SEO Audit - Website Crawler & Page Checker](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/seo-audit-website-crawler-page-checker)
-- [Broken Link Checker](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/broken-link-checker8)
-- [Shopify WooCommerce Products & Prices](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/shopify-woocommerce-products-prices)
-- [App Store Scraper - Apps, Reviews, Charts](https://rapidapi.com/%EC%9C%A4%EC%9E%AC%EC%88%9C/api/app-store-scraper-apps-reviews-charts)
+- [Social Media Post Generator - AI posts from any URL](https://rapidapi.com/sugared-ship-tools-api/api/social-media-post-generator-ai-posts-from-any-url) - one blog/YouTube URL in, a post for X, LinkedIn, Threads, Bluesky, Mastodon, Instagram, Reddit, email and more out, each fitted to the network's limit, with UTM tags ([write-up](https://dev.to/js_y_5b0d1a8c23972e708ee1/turn-one-blog-post-into-ready-posts-for-x-linkedin-instagram-and-reddit-with-one-api-call-59o9))
+- [Domain Checker - WHOIS, SSL, DNS, DMARC](https://rapidapi.com/sugared-ship-tools-api/api/domain-checker-whois-ssl-dns-dmarc)
+- [SEO Audit - Website Crawler & Page Checker](https://rapidapi.com/sugared-ship-tools-api/api/seo-audit-website-crawler-page-checker)
+- [Broken Link Checker](https://rapidapi.com/sugared-ship-tools-api/api/broken-link-checker8)
+- [Shopify WooCommerce Products & Prices](https://rapidapi.com/sugared-ship-tools-api/api/shopify-woocommerce-products-prices)
+- [App Store Scraper - Apps, Reviews, Charts](https://rapidapi.com/sugared-ship-tools-api/api/app-store-scraper-apps-reviews-charts)
 
 ## Also as agent skills on Agensi
 
