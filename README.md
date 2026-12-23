@@ -158,6 +158,7 @@ Prefer to run the checks inside Claude Code, Cursor or Codex without an Apify ac
 | [PDF Text & Table Extractor](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/pdf-text-table-extractor&utm_source=github) | Pulls clean text, Markdown tables and metadata out of local PDFs, whole folders or PDF links, with optional OCR for scanned pages | $5 |
 | [Merge & Deduplicate CSV/Excel Files](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/merge-deduplicate-csv-excel-files&utm_source=github) | Merges CSV, Excel, JSON files and Google Sheets into one table, removes duplicates by any column, fills gaps and filters rows | $5 |
 | [Bulk Image Downloader & Converter](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/bulk-image-downloader-converter&utm_source=github) | Converts, resizes and compresses whole folders of images (HEIC, JPG, PNG, WebP, AVIF) or downloads every image from web pages and link lists | $4.99 |
+| [Website to DESIGN.md and Tailwind Theme](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/website-to-design-md-and-tailwind-theme&utm_source=github) | Turns a website address into a DESIGN.md for your coding agent, plus design tokens and a Tailwind v4 theme, read from the site's real CSS | $4.99 |
 
 The first three together: [Website Health Kit bundle](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/bundles/website-health-kit-domains-ssl-seo-tech-stack&utm_source=github) ($14 instead of $19).
 
