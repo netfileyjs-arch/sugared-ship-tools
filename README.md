@@ -161,6 +161,7 @@ Prefer to run the checks inside Claude Code, Cursor or Codex without an Apify ac
 | [Website to DESIGN.md and Tailwind Theme](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/website-to-design-md-and-tailwind-theme&utm_source=github) | Turns a website address into a DESIGN.md for your coding agent, plus design tokens and a Tailwind v4 theme, read from the site's real CSS | $4.99 |
 | [Shopify ID Order Audit (January 18, 2027 change)](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/shopify-id-order-audit-january-18-2027-change&utm_source=github) | Finds code in your Shopify app or integration that relies on IDs going up or being numbers, with file, line and fix, grouped by the date it matters | $4.99 |
 | [Website Brand Kit: Logos, Colors & Fonts](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/website-brand-kit-logos-colors-fonts&utm_source=github) | Turns a website address into a folder with the logo files (SVG or PNG), favicons, brand colors with hex codes, fonts and social profiles, each with where it was found | $4.99 |
+| [Google Workspace AI Access Audit (Feb 2027 rule)](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/skills/google-workspace-ai-access-audit-feb-2027-rule&utm_source=github) | Finds where your code reaches Gmail, Drive and Calendar data, which of those places AI code can reach, and which calls have no tool in Google's MCP servers | $4.99 |
 
 The first three together: [Website Health Kit bundle](https://agensi.io/r/SUGAREDSHIPTOOLS?to=/bundles/website-health-kit-domains-ssl-seo-tech-stack&utm_source=github) ($14 instead of $19).
 
