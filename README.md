@@ -1,4 +1,18 @@
-# Sugared Ship Tools - ready-to-run data APIs on Apify
+# Sugared Ship Tools - data APIs for web pages, PDF files, domains and app reviews
+
+Five APIs with their own example repository: Python, Node.js, cURL and an n8n workflow, tested before publishing.
+
+| API and examples | What it does | Free plan |
+|---|---|---|
+| [Website to Markdown API](https://github.com/netfileyjs-arch/website-to-markdown-api) | A web page or a whole docs site as clean Markdown, with chunks for RAG | 300 requests / month |
+| [PDF Merge and Split API](https://github.com/netfileyjs-arch/pdf-merge-split-api) | Join up to 20 PDF files with page ranges, or split one | 100 requests / month |
+| [PDF Compress API](https://github.com/netfileyjs-arch/pdf-compress-api) | Shrink a PDF to a target size in KB, text stays sharp | 100 requests / month |
+| [App Store Reviews API](https://github.com/netfileyjs-arch/app-store-reviews-api) | App Store reviews, app details, search and top charts of any country | 1,000 requests / month |
+| [Disposable Email Check API](https://github.com/netfileyjs-arch/disposable-email-check-api) | Disposable e-mail check and signup risk score without SMTP, plus WHOIS, DNS and SSL | 1,000 requests / month |
+
+Try three of them in the browser without a key: [web page to Markdown](https://rapid.152-69-237-176.sslip.io/?utm_source=github&utm_campaign=markdown#markdown), [signup e-mail check](https://rapid.152-69-237-176.sslip.io/?utm_source=github&utm_campaign=domain#email), [Shopify store info](https://rapid.152-69-237-176.sslip.io/?utm_source=github&utm_campaign=shop#shop).
+
+## More tools on Apify
 
 Small, reliable data tools you can run from the browser, from your code (Python, JavaScript, cURL) or from an AI agent (MCP).
 You pay only for results (pay-per-event), with no subscription. Paid Apify plans get 10-50% off.
@@ -132,16 +146,23 @@ curl -X POST "https://api.apify.com/v2/acts/sugared_ship~website-screenshot/run-
 
 Take screenshots of many web pages at once: full page or one screen, desktop, tablet or phone size, one element by CSS selector, PNG, JPEG or PDF. [Open in Apify Store](https://apify.com/sugared_ship/website-screenshot)
 
-## Also as REST APIs on RapidAPI
+## All REST APIs on RapidAPI
 
-Same engines, plain HTTPS with a RapidAPI key (free plans included):
+Plain HTTPS with a RapidAPI key. The free plan stops at its limit, so there is no surprise bill. Every page starts with cURL, Python and Node.js examples.
 
-- [Social Media Post Generator - AI posts from any URL](https://rapidapi.com/sugared-ship-tools-api/api/social-media-post-generator-ai-posts-from-any-url) - one blog/YouTube URL in, a post for X, LinkedIn, Threads, Bluesky, Mastodon, Instagram, Reddit, email and more out, each fitted to the network's limit, with UTM tags ([write-up](https://dev.to/js_y_5b0d1a8c23972e708ee1/turn-one-blog-post-into-ready-posts-for-x-linkedin-instagram-and-reddit-with-one-api-call-59o9))
-- [Domain Checker - WHOIS, SSL, DNS, DMARC](https://rapidapi.com/sugared-ship-tools-api/api/domain-checker-whois-ssl-dns-dmarc)
-- [SEO Audit - Website Crawler & Page Checker](https://rapidapi.com/sugared-ship-tools-api/api/seo-audit-website-crawler-page-checker)
-- [Broken Link Checker](https://rapidapi.com/sugared-ship-tools-api/api/broken-link-checker8)
-- [Shopify WooCommerce Products & Prices](https://rapidapi.com/sugared-ship-tools-api/api/shopify-woocommerce-products-prices)
-- [App Store Scraper - Apps, Reviews, Charts](https://rapidapi.com/sugared-ship-tools-api/api/app-store-scraper-apps-reviews-charts)
+| API | Free requests / month | PRO: price / requests a month |
+|---|---|---|
+| [Website to Markdown - Clean Text for LLM & RAG](https://rapidapi.com/sugared-ship-tools-api/api/website-to-markdown-clean-text-for-llm-rag) | 300 | $5.99 / 10,000 |
+| [PDF Merge & Split API - Page Ranges, Duplex Printing](https://rapidapi.com/sugared-ship-tools-api/api/pdf-merge-split-api-page-ranges-duplex-printing) | 100 | $4.99 / 5,000 |
+| [PDF Compressor - Target File Size, Sharp Text](https://rapidapi.com/sugared-ship-tools-api/api/pdf-compressor-target-file-size-sharp-text) | 100 | $4.99 / 5,000 |
+| [App Store Scraper - Apps, Reviews, Charts](https://rapidapi.com/sugared-ship-tools-api/api/app-store-scraper-apps-reviews-charts) | 1,000 | $4.99 / 25,000 |
+| [Domain Checker - WHOIS, SSL, DNS, DMARC](https://rapidapi.com/sugared-ship-tools-api/api/domain-checker-whois-ssl-dns-dmarc) | 1,000 | $4.99 / 25,000 |
+| [SEO Audit - Website Crawler & Page Checker](https://rapidapi.com/sugared-ship-tools-api/api/seo-audit-website-crawler-page-checker) | 300 | $7.99 / 5,000 |
+| [Broken Link Checker](https://rapidapi.com/sugared-ship-tools-api/api/broken-link-checker8) | 300 | $7.99 / 5,000 |
+| [Shopify WooCommerce Products & Prices](https://rapidapi.com/sugared-ship-tools-api/api/shopify-woocommerce-products-prices) | 300 | $5.99 / 10,000 |
+| [Social Media Post Generator - AI posts from any URL](https://rapidapi.com/sugared-ship-tools-api/api/social-media-post-generator-ai-posts-from-any-url) | 100 | $9.99 / 2,000 |
+
+How the post generator works: [write-up on dev.to](https://dev.to/js_y_5b0d1a8c23972e708ee1/turn-one-blog-post-into-ready-posts-for-x-linkedin-instagram-and-reddit-with-one-api-call-59o9).
 
 ## Also as agent skills on Agensi
 
